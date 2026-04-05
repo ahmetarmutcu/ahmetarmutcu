@@ -1,4 +1,4 @@
-<h1 align="center">Merhaba, ben Ahmet 👋</h1>
+<h1 align="center">Merhaba, Ben Ahmet 👋</h1>
 
 <p align="center">
   <b>Senior Software Developer</b> · Istanbul, Turkey
